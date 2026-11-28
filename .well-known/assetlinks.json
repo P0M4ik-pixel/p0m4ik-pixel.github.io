@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "ru.chatstats.chat_stats",
+      "sha256_cert_fingerprints": [
+        "5B:29:86:D2:75:77:00:0A:D3:11:F0:A5:2B:36:9A:4A:67:C4:41:05:40:7D:A2:B1:48:E0:D7:2C:8F:73:12:0D"
+      ]
+    }
+  }
+]
