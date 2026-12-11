@@ -1,0 +1,7 @@
+{
+  "version": "0.5.0",
+  "build": 12,
+  "apkUrl": "https://p0m4ik-pixel.github.io/chat-stats.apk",
+  "sha256": "afdf14ade2326252a3c090f69c63cdf1a850f5ca110cd40ddb401e4924b0b81a",
+  "notes": "Главное меню Telegram/VK, общая статистика по обоим источникам, постоянное хранение архива VK и обновление прямо из приложения."
+}
